@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+ 
+body {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ 
+.container {
+    width: 95%;
+    max-width: 950px;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+ 
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0f172a;
+}
+ 
+h2 {
+    text-align: center;
+    margin: 20px 0;
+    color: #334155;
+}
+ 
+/* FORM */
+.formulario {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+ 
+input, select {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+    transition: 0.3s;
+}
+ 
+input:focus, select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 5px rgba(59,130,246,0.5);
+}
+ 
+/* BOTÕES */
+button {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPA</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Sistema de Fila de Atendimento (UPA)</h1>
+
+        <section class="formulario">
+            <input type="text" id="nome" placeholder="Nome do Paciente">
+            <input type="number" id="idade" placeholder="Idade do Paciente">
+            <input type="text" id="sintoma" placeholder="Sintoma do paciente">
+        </section>
+
+        <button onclick="cadastrarPaciente()">Cadastrar Paciente</button>
+
+        <select id="classificado" required>
+            <option value="Vermelha">Vermelha (IMEDIATO)</option>
+            <option value="Amerela">Amarela (URGÊNCIA)</option>
+            <option value="Verde">Verde (ATENDIMENTO COMUM)</option>
+        </select>
+
+        <section class="acoes">
+            <button onclick="chamarProximo()">Chamar Próximo</button>
+            <button onclick="limparFila()" class="limpar">Limpar Toda a Fila</button>
+        </section>
+
+        <h2>Paciente na Fila: <span id="container">0</span></h2>
+
+        <section id="fila" class="fila"></section>
+
+
+        </section>
+
+        <script src="script.js"></script>
+    </main>
+
+
+
+</body>
+
+</html>
